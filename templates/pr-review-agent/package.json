@@ -1,0 +1,19 @@
+{
+  "name": "@zts/pr-review-agent",
+  "version": "0.1.0",
+  "description": "AI-powered pull request review agent that analyzes diffs with Claude and posts feedback to GitHub.",
+  "private": true,
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@octokit/rest": "^21.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}

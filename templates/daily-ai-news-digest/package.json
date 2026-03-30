@@ -1,0 +1,20 @@
+{
+  "name": "@zts/daily-ai-news-digest",
+  "version": "1.0.0",
+  "description": "An AI agent that fetches RSS feeds, curates the top stories with Claude, and emails you a daily digest.",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "resend": "^4.1.2",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
